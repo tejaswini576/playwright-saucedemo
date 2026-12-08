@@ -62,7 +62,7 @@ test.describe('Sauce Demo Products Selection and Cart Updates', () => {
     await cheapestItem.locator('[data-test^="add-to-cart-"]').click();
 
     await expect(page.locator('.shopping_cart_badge')).toHaveText('1');
-    await page.locator('.shopping_cart_lik').click();
+    await page.locator('.shopping_cart_link').click();
     await expect(page).toHaveURL(/\/cart\.html/);
     await expect(page.locator('.cart_item')).toHaveCount(1);
     await expect(page.locator('.cart_item .inventory_item_name')).toHaveText(cheapestName);
