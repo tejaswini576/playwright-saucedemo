@@ -1,5 +1,6 @@
 // tests/cart.spec.js
 const { test, expect } = require('@playwright/test');
+test.setTimeout(30000);
 
 test.describe('Sauce Demo E-Commerce Cart Flow', () => {
   test('shows products list when already authenticated', async ({ page }) => {
